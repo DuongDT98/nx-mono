@@ -2,7 +2,10 @@
   "name": "@nx-mono/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "dev": "nx run nx-mono:dev",
+    "test": "nx run nx-mono:test"
+  },
   "private": true,
   "dependencies": {
     "next": "~15.2.4",
